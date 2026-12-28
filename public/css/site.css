@@ -825,3 +825,35 @@ body.no-webgpu {
   position: relative;
   user-select: none;
 }
+
+/* --------------------------------------------------------------------------
+   作品少于 4 个时的大卡片版式 + 封面图（本项目自己加的，不是 MagicBento
+   原样式）。卡片现在可能是 <a>，要盖掉全局 a 的下划线。
+   -------------------------------------------------------------------------- */
+.card-grid--featured {
+  max-width: none;
+  gap: 1.25rem;
+  padding: 0;
+  font-size: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+}
+.card-grid--featured .magic-bento-card { aspect-ratio: auto; justify-content: flex-start; }
+.card-grid--featured .magic-bento-card:nth-child(n) { grid-column: auto; grid-row: auto; }
+a.magic-bento-card,
+a.magic-bento-card:hover { border-bottom: 1px solid var(--border-color); }
+.magic-bento-card--cover { padding: 0; }
+.magic-bento-card__cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-color);
+}
+.magic-bento-card--cover .magic-bento-card__header { padding: 1.4rem 1.5rem 0; }
+.magic-bento-card--cover .magic-bento-card__content { padding: 0.5rem 1.5rem 1.6rem; }
+.card-grid--featured .magic-bento-card__label { font-size: var(--step--1); color: var(--color-muted); }
+.card-grid--featured .magic-bento-card__title { font-size: var(--step-1); font-weight: var(--weight-title); }
+.card-grid--featured .magic-bento-card__description { --clamp-desc: 4; font-size: var(--step-0); line-height: 1.55; }
+@media (max-width: 599px) {
+  .card-grid--featured { width: 100%; }
+}

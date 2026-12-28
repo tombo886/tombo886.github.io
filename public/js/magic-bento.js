@@ -61,51 +61,25 @@ const DEFAULTS = {
 };
 
 /* ----------------------------------------------------------------------
-   六张占位卡：结构和字段复用 _archive/removed-sections.html 里第一轮
-   归档的十个项目卡（项目名 / 角色 / 领域 / 一句话说明），挑了六个搬过来
-   当占位，比凭空编的更接近最终形态。title/description 全部标了 TODO——
-   这不是最终文案，用户会自己填真实内容。label 用的是原卡片的"角色"
-   字段，不是 TODO（没被要求标，且太短不适合加前缀）。
-   ---------------------------------------------------------------------- */
-/* 卡片数据现在由后端 GET /api/projects 提供（data/projects.json），
+   作品卡片。数据来自 GET /api/projects（data/projects.json），由
    createMagicBento(container, { cards }) 传进来；没传或接口失败时退回
-   下面这份内置占位，保证纯静态打开时第三屏也不是空的。 */
-const PLACEHOLDER_CARDS = [
+   下面这份内置数据，内容和 data/projects.json 保持一致。
+   href / image 可选：有 href 时整张卡是链接，有 image 时顶部显示封面。
+   ---------------------------------------------------------------------- */
+const FALLBACK_CARDS = [
   {
-    label: 'Lead product designer',
-    title: 'TODO — Aperture: Defect Review Console',
-    description:
-      'TODO — A review console that lets quality engineers confirm or reject machine-vision defect calls in under three seconds.',
+    label: "Product experience designer · 2026",
+    title: "DeteX: Smart Camera Software",
+    description: "Designed from zero to one: an AI camera that people new to machine vision can set up themselves.",
+    href: "work/detex/index.html",
+    image: "work/detex/img/poster.webp",
   },
   {
-    label: 'Lead product designer',
-    title: 'TODO — Halide: Camera Calibration Flow',
-    description:
-      'TODO — A guided calibration flow that cut average setup time for a six-camera inspection cell from 40 minutes to 11.',
-  },
-  {
-    label: 'Product designer',
-    title: 'TODO — Signal: Alert Triage for Night Shift',
-    description:
-      'TODO — An alert model that groups correlated machine faults so a single operator can cover 4 cells overnight.',
-  },
-  {
-    label: 'Design system lead',
-    title: 'TODO — Basis: Interface Design System',
-    description:
-      'TODO — A design system for control-room software: dense data tables, colour that survives a factory floor, and a three-weight type scale.',
-  },
-  {
-    label: 'Product designer',
-    title: 'TODO — Bench: Annotation Tooling',
-    description:
-      'TODO — An annotation tool designed around the reality that the people labelling defects are the people who make the parts.',
-  },
-  {
-    label: 'Sole designer',
-    title: 'TODO — Origin: First Operator Interface',
-    description:
-      'TODO — The first shipped operator interface for a vision inspection station, built with 2 engineers in 11 weeks.',
+    label: "Interaction designer · 2026",
+    title: "LinX: An Agent Inside DeteX",
+    description: "Describe the inspection in one sentence. See exactly what will change. Nothing is saved until you approve.",
+    href: "work/linx/index.html",
+    image: "work/linx/img/cover.webp",
   },
 ];
 
@@ -148,12 +122,13 @@ function buildCard(data, opts) {
   if (opts.enableBorderGlow) classes.push('magic-bento-card--border-glow');
   if (opts.enableStars) classes.push('particle-container');
 
-  const card = document.createElement('div');
+  const card = document.createElement(data.href ? 'a' : 'div');
+  if (data.href) card.href = data.href;
   card.className = classes.join(' ');
   /* 原组件的卡片是纯 div，没有 tabindex，键盘完全够不到——这是这一版
      跟原组件的一处刻意偏离，不是疏忽：这个项目全程要求"键盘 Tab 能走完
      所有交互元素、焦点样式清晰可见"，卡片以后是要链接到真实作品的，
-     现在只是内容没定，不是"不该被 Tab 到"。焦点样式见 site.css 里
+     带 href 的卡片本身就是链接。焦点样式见 site.css 里
      .magic-bento-card:focus-visible。 */
   card.tabIndex = 0;
   card.style.backgroundColor = '#120F17';
@@ -177,6 +152,15 @@ function buildCard(data, opts) {
   content.appendChild(title);
   content.appendChild(description);
 
+  if (data.image) {
+    const cover = document.createElement('img');
+    cover.className = 'magic-bento-card__cover';
+    cover.src = data.image;
+    cover.alt = '';
+    cover.loading = 'lazy';
+    card.classList.add('magic-bento-card--cover');
+    card.appendChild(cover);
+  }
   card.appendChild(header);
   card.appendChild(content);
   return card;
@@ -458,7 +442,9 @@ export function createMagicBento(container, options = {}) {
   grid.className = 'card-grid bento-section';
   container.appendChild(grid);
 
-  const cardData = Array.isArray(opts.cards) && opts.cards.length ? opts.cards : PLACEHOLDER_CARDS;
+  const cardData = Array.isArray(opts.cards) && opts.cards.length ? opts.cards : FALLBACK_CARDS;
+  /* 作品不多时用大卡片并排，不用原组件的六格拼版。 */
+  if (cardData.length < 4) grid.classList.add('card-grid--featured');
   const cards = cardData.map(data => {
     const card = buildCard(data, opts);
     grid.appendChild(card);

@@ -246,6 +246,7 @@ portfolio-demo/
 │   │   ├── magic-bento-init.js  接入逻辑，从 /api/projects 取数据
 │   │   ├── phone-reveal.js      电话点击显示，从 /api/contact/phone 取号码
 │   │   └── vendor/              gsap + vgpu 家族
+│   ├── work/                作品详情页，每个项目一个目录（detex/、linx/），样式在 css/case.css
 │   ├── fonts/
 │   │   ├── inter/          InterVariable.woff2（OFL）
 │   │   └── harmonyos/      三个未经修改的 .ttf + 华为授权原文
