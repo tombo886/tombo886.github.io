@@ -36,104 +36,137 @@
   </header>
 
   <main id="main-content">
-<header class="case-hero">
-      <a class="case-back" href="../../index.html#work">← Work</a>
-      <h1><span>让不懂算法的人，</span><span>也能配好一台 AI 相机</span></h1>
-      <p class="case-lead">DeteX 是一台 AI 智能相机，拍图、检测、判定、给产线发结果，都在一台相机里完成。我从 0 到 1 负责它的软件设计。</p>
-      <dl class="case-facts">
-        <div><dt>角色</dt><dd>产品体验设计师</dd></div>
-        <div><dt>范围</dt><dd>信息架构、交互、界面、组件库、走查</dd></div>
-        <div><dt>公司</dt><dd>UnitX</dd></div>
-        <div><dt>年份</dt><dd><time datetime="2026">2026</time></dd></div>
-      </dl>
-    </header>
+<header class="board hero"><div class="w">
+      <a class="hero__back" href="../../index.html#work">← Work</a>
+      <h1 class="xl"><span class="ph">让不懂算法的人，</span><span class="ph">也能配好</span><span class="ph">一台 AI 相机</span></h1>
+      <p class="hero__lead md">DeteX 是一台 AI 智能相机，拍图、检测、判定、给产线发结果，都在一台相机里完成。我从 0 到 1 负责它的软件设计。</p>
+      <div class="hero__stage"><div class="shot"><img src="img/tools.webp" width="1920" height="1080" alt="DeteX 工具选择页：左侧相机画面，右侧检测工具列表" /></div></div>
+    </div></header>
 
-    <figure class="case-wide">
-      <video controls preload="none" playsinline poster="img/poster.webp" width="1280" height="720" aria-label="DeteX 产品宣传片">
-        <source src="detex-promo.mp4" type="video/mp4" />
-      </video>
-      <figcaption>DeteX 产品宣传片，1 分 43 秒，有声音。片中的步骤做了精简，没有展示定位；实际流程是 4 步。</figcaption>
+    <section class="board "><div class="w">
+<dl class="facts"><div><dt>角色</dt><dd>产品体验设计师</dd></div><div><dt>范围</dt><dd>信息架构、交互、界面、组件库、走查</dd></div><div><dt>公司</dt><dd>UnitX</dd></div><div><dt>年份</dt><dd><time datetime="2026">2026</time></dd></div></dl>
+<figure class="film">
+      <video controls preload="none" playsinline poster="img/poster.webp" width="1280" height="720" aria-label="DeteX 产品宣传片"><source src="detex-promo.mp4" type="video/mp4" /></video>
+      <figcaption class="note">DeteX 产品宣传片，1 分 43 秒，有声音。片中的步骤做了精简，没有展示定位；实际流程是 4 步。</figcaption>
     </figure>
+    </div></section>
 
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="ph">用户是来检零件的，</span><span class="ph">不是来学算法的</span></h2></div>
-      <div class="chapter__body">
-<p>工厂做视觉检测，以前主要有两种选择。普通传感器好装，但条件一变就不准。大型视觉系统能力强，但部署要几周，成本也高。DeteX 要补的是中间这一档。</p><figure><img src="img/gap.webp" width="1280" height="480" loading="lazy" alt="左边是普通传感器，右边是大型视觉系统，中间没有选择" /><figcaption>产品定位，画面来自宣传片</figcaption></figure>
-<p>能力靠算法和硬件，用得起来要靠设计。配一次检测，实际上是在配一组算法：图怎么拍，零件怎么找，用哪种检测，判定线画在哪里。而用户在工厂现场，经常离线，很多人第一次接触视觉检测。</p></div>
-    </section>
-    <section class="statement">
-      <h2>交互，是算法质量的延伸</h2>
-      <p>算法再准，用户框错了、配错了，结果照样不准。反过来，算法拿不准的地方，好的交互能让用户轻松补上。测量工具的方案探索就是一个例子：用户不用自己描边，只要告诉算法量哪两个。</p>
-      <ol class="steps-strip"><li><svg viewBox="0 0 194 124" role="presentation" aria-hidden="true"><path d="M70 26c14-10 40-8 48 8 6 12-2 22 2 34 4 14 2 32-12 38-16 8-40 4-46-10-6-16 4-24 2-38-2-12-4-24 6-32z" fill="#77727f"/><circle cx="28" cy="70" r="11" fill="#77727f"/><circle cx="166" cy="30" r="11" fill="#77727f"/><circle cx="160" cy="98" r="11" fill="#77727f"/></svg><p>相机拍到零件</p></li><li><svg viewBox="0 0 194 124" role="presentation" aria-hidden="true"><path d="M70 26c14-10 40-8 48 8 6 12-2 22 2 34 4 14 2 32-12 38-16 8-40 4-46-10-6-16 4-24 2-38-2-12-4-24 6-32z" fill="#5b4a94"/><circle cx="28" cy="70" r="11" fill="#5b4a94"/><circle cx="166" cy="30" r="11" fill="#5b4a94"/><circle cx="160" cy="98" r="11" fill="#5b4a94"/></svg><p>算法找出图上所有特征</p></li><li><svg viewBox="0 0 194 124" role="presentation" aria-hidden="true"><path d="M70 26c14-10 40-8 48 8 6 12-2 22 2 34 4 14 2 32-12 38-16 8-40 4-46-10-6-16 4-24 2-38-2-12-4-24 6-32z" fill="#5b4a94"/><circle cx="28" cy="70" r="11" fill="#5b4a94"/><circle cx="166" cy="30" r="11" fill="#5b4a94"/><circle cx="160" cy="98" r="11" fill="#5b4a94"/><rect x="12" y="54" width="32" height="32" fill="#a855f733" stroke="#7c3aed" stroke-width="2"/><rect x="144" y="82" width="32" height="32" fill="#a855f733" stroke="#7c3aed" stroke-width="2"/></svg><p>用户只框选要量的两个</p></li><li><svg viewBox="0 0 194 124" role="presentation" aria-hidden="true"><path d="M70 26c14-10 40-8 48 8 6 12-2 22 2 34 4 14 2 32-12 38-16 8-40 4-46-10-6-16 4-24 2-38-2-12-4-24 6-32z" fill="#5b4a94"/><circle cx="28" cy="70" r="11" fill="#5b4a94"/><circle cx="166" cy="30" r="11" fill="#5b4a94"/><circle cx="160" cy="98" r="11" fill="#5b4a94"/><path d="M28 70L160 98" stroke="#b4234a" stroke-width="2.5"/><circle cx="28" cy="70" r="3.5" fill="#b4234a"/><circle cx="160" cy="98" r="3.5" fill="#b4234a"/><rect x="58" y="70" width="72" height="22" rx="4" fill="#fff"/><text x="94" y="86" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter,sans-serif" fill="#b4234a">132.8 mm</text></svg><p>距离直接算出来</p></li></ol>
-    </section>
+    <section class="board light"><div class="w">
+<div class=""><h2 class="xl"><span class="ph">用户是来</span><span class="ph">检零件的，</span><span class="sub"><span class="ph">不是来学算法的</span></span></h2></div>
+<div class="g3"><div class="card "><h3>普通传感器</h3><p>好装，但条件一变就不准。</p></div><div class="card hot"><h3>DeteX</h3><p>补上中间这一档：能力靠算法和硬件，用得起来靠设计。</p></div><div class="card "><h3>大型视觉系统</h3><p>能力强，但部署要几周，成本也高。</p></div></div>
+<p class="md">配一次检测，实际上是在配一组算法：图怎么拍，零件怎么找，用哪种检测，判定线画在哪里。而用户在工厂现场，经常离线，很多人第一次接触视觉检测。</p>
+<figure class="bleed" style="margin-bottom:calc(-1*clamp(4.5rem,11vw,9rem))"><img src="img/robot.webp" width="1280" height="612" loading="lazy" alt="机械臂末端装着 DeteX 相机，对着传送带上的线圈" /></figure>
+    </div></section>
 
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="ph">五个用户诉求</span></h2></div>
-      <div class="chapter__body"><p>我按 Job Story 整理诉求：在什么情境下，用户想做什么，得到什么结果。五个诉求背后，都有一层算法的复杂性要设计来消化。</p><ol class="needs"><li><a href="#need-1"><span class="num">1</span><span>加了新工具，还按原来的方法用</span><small>产线工程师</small></a></li><li><a href="#need-2"><span class="num">2</span><span>说清要查什么，就能配出检测</span><small>第一次使用的工程师</small></a></li><li><a href="#need-3"><span class="num">3</span><span>改判定之前，先知道会怎么判</span><small>工程师、质检员</small></a></li><li><a href="#need-4"><span class="num">4</span><span>换了零件、换了人，检测条件不变</span><small>操作员、集成商</small></a></li><li><a href="#need-5"><span class="num">5</span><span>判了 NG，能找到哪一段出了问题</span><small>现场支持、工程师</small></a></li></ol></div>
-    </section>
-    <section class="chapter" id="need-1">
-      <div class="chapter__head"><h2><span class="chapter__no num">1</span><span class="ph">加了新工具，</span><span class="ph">还按原来的方法用</span></h2></div>
-      <div class="chapter__body"><blockquote class="story"><b>当</b>产线要多检一项，我得加一个没用过的检测工具时，<b>我希望</b>它和我已经会的工具用同样的步骤操作，<b>这样我就能</b>当场配好、继续生产，<b>而不是</b>为了一个新工具，把软件重新学一遍。<cite>产线工程师</cite></blockquote><div class="shift"><div><h4>算法难在哪</h4><p>分类给出类别，分割给出面积，计数给出数量，读码给出文字。界面跟着这些差别走，用户每加一个工具就要重学一次。</p></div><div><h4>我的设计</h4><p>差别留在内部，操作保持一致。</p></div></div><h3>每一页都用同一套骨架</h3>
-<p>顶部是 4 个步骤，左边看图，右边操作，底部看设备状态。定位和工具选择做的事完全不同，但看的位置和操作的位置不变。点击之后页面变化越小，用户越有把握。</p>
-<div class="case-pair"><figure><img src="img/positioning.webp" width="1600" height="900" loading="lazy" alt="定位页：左侧是相机画面，右侧是定位列表和测试区" /><figcaption>定位：让检测框跟着零件走。零件上的编码已模糊处理</figcaption></figure><figure><img src="img/tools.webp" width="1600" height="900" loading="lazy" alt="工具选择页：左侧是相机画面，右侧是检测工具列表和测试区" /><figcaption>工具选择：换了任务，位置不变</figcaption></figure></div>
-<h3>按用法给工具分类，而不是按算法原理</h3>
-<p>同一类工具用法相同，学会一个，其他的就容易上手。不需要训练的工具去掉训练这一步，其余步骤还在原来的位置。</p><table class="case-table"><thead><tr><th scope="col">类型</th><th scope="col">工具</th><th scope="col">图片用来做什么</th><th scope="col">改完什么时候生效</th></tr></thead><tbody><tr><td>学习型</td><td data-l="工具">分类、分割、计数</td><td data-l="图片用来做什么">训练 AI，要逐张标注</td><td data-l="改完什么时候生效">改标注要重新训练，只改判定规则立即生效</td></tr><tr><td>规则型</td><td data-l="工具">读码、OCR、测量、定位</td><td data-l="图片用来做什么">只用来验证</td><td data-l="改完什么时候生效">立即生效</td></tr></tbody></table><p>规则型工具不列出一排图片。列出来，用户会以为每一张都要标注。</p>
-<div class="case-pair"><figure><img src="img/label.webp" width="1100" height="720" loading="lazy" alt="标注界面：用户在零件图片上圈出两处划伤" /><figcaption>学习型工具：用户圈出划伤，告诉 AI 要找什么</figcaption></figure><figure><img src="img/result.webp" width="1150" height="622" loading="lazy" alt="检测结果：相机在零件上标出划伤，显示位置和面积，结果为 NG" /><figcaption>训练后，相机自己找出划伤，判 NG</figcaption></figure></div>
-<h3>能少一个模式，就少一个</h3>
-<p>定位时，要告诉算法哪些地方不参与匹配，比如反光和文字。常见的做法是加一个“添加 / 排除”切换。我没有加：画出来的就是有效区域，不要的地方用橡皮擦擦掉。用户不需要知道自己处在哪个模式。</p></div>
-    </section>
-    <section class="chapter" id="need-2">
-      <div class="chapter__head"><h2><span class="chapter__no num">2</span><span class="ph">说清要查什么，</span><span class="ph">就能配出检测</span></h2></div>
-      <div class="chapter__body"><blockquote class="story"><b>当</b>我第一次给一个零件配检测，只知道要查什么、不知道该用哪个工具时，<b>我希望</b>软件帮我选好工具，再告诉我下一步做什么，<b>这样我就能</b>自己把检测跑起来，<b>而不是</b>先去学视觉知识，或者等懂视觉的工程师来配。<cite>第一次使用 DeteX 的产线工程师</cite></blockquote><div class="shift"><div><h4>算法难在哪</h4><p>用户说的是“有没有划伤”，算法要的是工具类型、检测区域、训练图片和判定阈值。</p></div><div><h4>我的设计</h4><p>翻译交给系统，用户只管确认。</p></div></div><h3>把算法的先后依赖，排成 4 步</h3>
-<p>图拍不清，后面的检测就不准。零件会移动，检测框就要先跟上。成像、定位、工具选择、通信，这个顺序就是算法之间的依赖关系。用户照着走，不需要先理解它。</p>
-<h3>把工程师的经验，写成一句提示</h3>
-<p>框画得好不好，直接影响算法准不准。懂视觉的人知道不同算法要画不同的框，新手不知道。所以每种工具在画框时，都有自己的一句提示。</p><table class="case-table"><thead><tr><th scope="col">工具</th><th scope="col">画框时的提示</th></tr></thead><tbody><tr><td>分类</td><td data-l="画框时的提示">只框住要分类的对象，框进背景会影响判定</td></tr><tr><td>分割</td><td data-l="画框时的提示">框住所有可能出现缺陷的区域，不只是当前样品上的缺陷</td></tr><tr><td>计数</td><td data-l="画框时的提示">框住全部目标，别让框线切断边上的</td></tr><tr><td>读码</td><td data-l="画框时的提示">框住完整的码，四周留出空白</td></tr><tr><td>测量</td><td data-l="画框时的提示">框住完整的边缘，两侧留出余量</td></tr><tr><td>OCR</td><td data-l="画框时的提示">框住全部字符，四周留少量余量</td></tr></tbody></table><h3>分清哪些是用户画的，哪些是算法找到的</h3>
-<p>测量一个圆时，用户画的是搜索范围，圆本身由算法找。搜索范围可以拖动，算法找到的圆不能。结果不准时，用户就知道该去调范围，而不是去拖那个圆。</p>
-<p>再往前一步，用户可以直接说一句话开始配置，见 <a href="../linx/index.html">LinX</a>。</p></div>
-    </section>
-    <section class="chapter" id="need-3">
-      <div class="chapter__head"><h2><span class="chapter__no num">3</span><span class="ph">改判定之前，</span><span class="ph">先知道会怎么判</span></h2></div>
-      <div class="chapter__body"><blockquote class="story"><b>当</b>我要调整判定规则时，<b>我希望</b>在生效之前看到哪些零件的结果会变，<b>这样我就能</b>放心确认，<b>而不是</b>改完就上线，等出了误判才发现设错了。<cite>对检测结果负责的工程师或质检员</cite></blockquote><div class="shift"><div><h4>算法难在哪</h4><p>算法给出的是置信度和像素面积，用户关心的是零件能不能放行。阈值差一点，结果就可能反过来。</p></div><div><h4>我的设计</h4><p>上线之前，先让用户看到后果。</p></div></div><h3>先用旧图测一遍</h3>
-<p>改完规则或重新训练以后，用户可以拿历史图片回测。只看良率变了多少还不够，所以结果单独列出改判的图片：哪些从 OK 变成 NG，哪些从 NG 变成 OK，每张都写明原因，例如 <code>Feature_5 area 4,823 px² &gt; 4,000</code>。</p>
-<h3>哪些改动会让 AI 失效，提前说</h3>
-<p>用户不知道哪些改动会影响模型，就会什么都不敢改。我把改动分成两类：</p>
-<ul><li><strong>放心改：</strong>改名、改颜色、启用或停用。</li><li><strong>要重新训练：</strong>改检测区域、改训练图片。改之前会提示 <code>Changing the ROI will discard the trained model.</code></li></ul>
-<h3>测试不影响产线</h3>
-<p>配置时的测试结果不会发给产线控制器，否则可能触发剔除动作，也不计入产线数据。用户可以放心多试几次。</p></div>
-    </section>
-    <section class="chapter" id="need-4">
-      <div class="chapter__head"><h2><span class="chapter__no num">4</span><span class="ph">换了零件、换了人，</span><span class="ph">检测条件不变</span></h2></div>
-      <div class="chapter__body"><blockquote class="story"><b>当</b>同一台相机要换一种零件生产，而当初配置的人不在现场时，<b>我希望</b>每个项目记住自己的检测条件，条件不对时直接告诉我，<b>这样我就能</b>让每个零件都在训练时的条件下检测，<b>而不是</b>靠上一个人口头交代。<cite>检多种零件的操作员或集成商</cite></blockquote><div class="shift"><div><h4>算法难在哪</h4><p>算法准不准，和训练时的图片、检测区域、定位都有关。这些条件如果只有配置的人知道，换个人就容易出错。</p></div><div><h4>我的设计</h4><p>把算法的前提条件，放到界面上。</p></div></div><h3>接手的人，一眼看到现在的状态</h3>
-<p>有没有训练、定位找到没有，都直接写在工具列表上。跟着同一个定位走的工具收在一组，定位没找到时，哪些工具受影响也看得出来。</p><figure class="fig-narrow"><img src="img/tool-status.webp" width="581" height="588" loading="lazy" alt="工具列表：第一组定位没找到，第二组定位已找到，未训练的工具有红色标记" /></figure><h3>算法的前提，写成一句话</h3>
-<p>检测区域没有绑定定位时，如果只显示“未绑定”，用户不知道后果。界面写的是：<code>ROI stays fixed to the frame — will not follow if the part shifts.</code></p>
-<h3>每个人只碰自己该碰的部分</h3>
-<p>产品分成编程、运行、产线数据三块。工程师配置；操作员可以跑机、查看，但改不了配置，不用担心点错。</p>
-<h3>意外停机以后，等人决定</h3>
-<p>断电或断网后重新打开，软件停在暂停状态，写明几点停的，让用户选择恢复或停止。它不会自动继续，因为相机可能已经被搬到了另一条线。</p></div>
-    </section>
-    <section class="chapter" id="need-5">
-      <div class="chapter__head"><h2><span class="chapter__no num">5</span><span class="ph">判了 NG，</span><span class="ph">能找到哪一段出了问题</span></h2></div>
-      <div class="chapter__body"><blockquote class="story"><b>当</b>产线突然连续判 NG 时，<b>我希望</b>看到问题出在图像、定位、工具还是规则，<b>这样我就能</b>只改出错的那一段，尽快恢复生产，<b>而不是</b>把所有设置挨个试一遍。<cite>来现场排查的支持工程师或产线工程师</cite></blockquote><div class="shift"><div><h4>算法难在哪</h4><p>一个 NG 可能来自四个地方：图没拍好、定位没找到、模型没认对、规则设错了。用户只看到最后的 NG。</p></div><div><h4>我的设计</h4><p>把判定过程摊开，让用户找到出错的那一段。</p></div></div><h3>结果分四层，先看结论，再看原因</h3>
-<p>一张图上可能有很多工具的框、轮廓和数值，全部平铺，谁也看不清。结论一直在最上面，下面逐层展开。点选一个工具，它的结果高亮，其他变淡。</p>
-<ol class="layers"><li>这个零件是 OK 还是 NG</li><li>哪个工具判了 NG</li><li>算法在图上找到了什么</li><li>具体数值和判定条件</li></ol><figure><img src="img/run.webp" width="1306" height="916" loading="lazy" alt="跑机画面：顶部显示 NG，图上标出各工具的区域、结果和算法找到的特征" /><figcaption>跑机画面，设计稿</figcaption></figure><h3>NG 的原因，列成一张表</h3>
-<p>下图里，类别认对了，但置信度只有 82%，没到要求的 85%，所以判 NG。工程师不用猜，就知道该去看训练图片或阈值。</p><figure class="fig-narrow"><img src="img/ng-reason.webp" width="566" height="294" loading="lazy" alt="判定表：置信度 82%，要求大于 85%，判 NG；类别符合，判 OK" /></figure><h3>“没测成”和“测出不良”分开记录</h3>
-<p>定位没找到零件时，检测其实没有完成。如果和真正的缺陷记成同一种 NG，缺陷统计就不可信了。所以发给产线的信号、产线数据和回测，都能区分是相机没找到零件，还是零件确实有问题。</p></div>
-    </section>
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="ph">先定规则，</span><span class="ph">再画界面</span></h2></div>
-      <div class="chapter__body">
-<p>现场收集到的都是具体场景。逐个满足，产品会越来越难维护。我的做法是先找共性、定规则，让一条规则覆盖多个场景，再落到每一页。</p>
-<ul>
-<li><strong>按钮置灰，必须写原因。</strong>例如 <code>Train all tools first.</code></li>
-<li><strong>动作没完成，先停用其他操作。</strong>避免用户画到一半就跑到别处。</li>
-<li><strong>连续点击，只执行一次。</strong>训练、保存这类按钮都要防止重复触发。</li>
-<li><strong>不把算法的报错直接丢给用户。</strong>先说发生了什么、该怎么办：<code>Training failed. Image size mismatch. Retake images.</code> 原始报错收进详情，留给工程师。</li>
-</ul>
-<p>规则和组件库一起交付给开发。开发完成后，我再对照设计稿走查，逐条修改。</p>
-<h3>有意不做的事</h3>
-<p>每一页先写清用户要确认的三四件事，对应不上的元素不放。画布上能直接拖的参数，不在面板里重复一遍。不确定的功能直接砍掉。</p></div>
-    </section>
-    <a class="next" href="../linx/index.html"><span>下一个项目</span><strong>LinX：<span class="ph">AI 替你配置，</span><span class="ph">由你来确认</span></strong></a>
+    <section class="board violet"><div class="w">
+<div class=""><h2 class="xl"><span class="ph">交互，</span><span class="ph">是算法质量的延伸</span></h2></div>
+<p class="md">算法再准，用户框错了、配错了，结果照样不准。反过来，算法拿不准的地方，好的交互能让用户轻松补上。</p>
+<ol class="g4 keep2 dia" style="--bgd:#5a40c4;list-style:none;padding:0;margin-bottom:0"><li><svg viewBox="0 0 194 124" aria-hidden="true"><path d="M70 26c14-10 40-8 48 8 6 12-2 22 2 34 4 14 2 32-12 38-16 8-40 4-46-10-6-16 4-24 2-38-2-12-4-24 6-32z" fill="#8f7ae6"/><circle cx="28" cy="70" r="11" fill="#8f7ae6"/><circle cx="166" cy="30" r="11" fill="#8f7ae6"/><circle cx="160" cy="98" r="11" fill="#8f7ae6"/></svg><h3 class="md">相机拍到零件</h3></li><li><svg viewBox="0 0 194 124" aria-hidden="true"><path d="M70 26c14-10 40-8 48 8 6 12-2 22 2 34 4 14 2 32-12 38-16 8-40 4-46-10-6-16 4-24 2-38-2-12-4-24 6-32z" fill="#e6deff"/><circle cx="28" cy="70" r="11" fill="#e6deff"/><circle cx="166" cy="30" r="11" fill="#e6deff"/><circle cx="160" cy="98" r="11" fill="#e6deff"/></svg><h3 class="md">算法找出所有特征</h3></li><li><svg viewBox="0 0 194 124" aria-hidden="true"><path d="M70 26c14-10 40-8 48 8 6 12-2 22 2 34 4 14 2 32-12 38-16 8-40 4-46-10-6-16 4-24 2-38-2-12-4-24 6-32z" fill="#e6deff"/><circle cx="28" cy="70" r="11" fill="#e6deff"/><circle cx="166" cy="30" r="11" fill="#e6deff"/><circle cx="160" cy="98" r="11" fill="#e6deff"/><rect x="12" y="54" width="32" height="32" fill="#c8b4ff55" stroke="#c8b4ff" stroke-width="2"/><rect x="144" y="82" width="32" height="32" fill="#c8b4ff55" stroke="#c8b4ff" stroke-width="2"/></svg><h3 class="md">用户框选要量的两个</h3></li><li><svg viewBox="0 0 194 124" aria-hidden="true"><path d="M70 26c14-10 40-8 48 8 6 12-2 22 2 34 4 14 2 32-12 38-16 8-40 4-46-10-6-16 4-24 2-38-2-12-4-24 6-32z" fill="#c8b4ff"/><circle cx="28" cy="70" r="11" fill="#c8b4ff"/><circle cx="166" cy="30" r="11" fill="#c8b4ff"/><circle cx="160" cy="98" r="11" fill="#c8b4ff"/><path d="M28 70L160 98" stroke="#17131f" stroke-width="2.5"/><circle cx="28" cy="70" r="4" fill="#17131f"/><circle cx="160" cy="98" r="4" fill="#17131f"/><rect x="56" y="71" width="78" height="24" rx="5" fill="#17131f"/><text x="95" y="88" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter,sans-serif" fill="#fff">132.8 mm</text></svg><h3 class="md">距离直接算出来</h3></li></ol>
+<p class="body">这是测量工具的一次方案探索：用户不用自己描边，只要告诉算法量哪两个。</p>
+    </div></section>
+
+    <section class="board light"><div class="w">
+<div class="head"><h2 class="lg"><span class="ph">五个用户诉求</span><span class="sub"><span class="ph">每个背后，</span><span class="ph">都有一层算法的复杂性</span></span></h2><p class="body">我按 Job Story 整理诉求：在什么情境下，用户想做什么，得到什么结果。</p></div>
+<nav class="needs" aria-label="五个用户诉求"><a href="#need-1"><b class="num">1</b><span><strong><span class="ph">加了新工具，</span><span class="ph">还按原来的方法用</span></strong><small>产线工程师</small></span></a><a href="#need-2"><b class="num">2</b><span><strong><span class="ph">说清要查什么，</span><span class="ph">就能配出检测</span></strong><small>第一次使用的工程师</small></span></a><a href="#need-3"><b class="num">3</b><span><strong><span class="ph">改判定之前，</span><span class="ph">先知道会怎么判</span></strong><small>工程师、质检员</small></span></a><a href="#need-4"><b class="num">4</b><span><strong><span class="ph">换了零件、换了人，</span><span class="ph">检测条件不变</span></strong><small>操作员、集成商</small></span></a><a href="#need-5"><b class="num">5</b><span><strong><span class="ph">判了 NG，</span><span class="ph">能找到哪一段出了问题</span></strong><small>现场支持、工程师</small></span></a></nav>
+    </div></section>
+
+    <section class="board " id="need-1"><div class="w">
+<div class="open"><span class="open__n num" aria-hidden="true">1</span><div><h2 class="lg"><span class="ph">加了新工具，</span><span class="ph">还按原来的方法用</span></h2><blockquote class="story"><b>当</b>产线要多检一项，我得加一个没用过的检测工具时，<b>我希望</b>它和我已经会的工具用同样的步骤操作，<b>这样我就能</b>当场配好、继续生产，<b>而不是</b>为了一个新工具，把软件重新学一遍。<cite>产线工程师</cite></blockquote></div></div>
+<div class="turn"><div><h4>算法难在哪</h4><p class="body">分类给出类别，分割给出面积，计数给出数量，读码给出文字。界面跟着这些差别走，用户每加一个工具就要重学一次。</p></div><svg viewBox="0 0 56 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 12h52M43 2l10 10-10 10"/></svg><div><h4>我的设计</h4><p class="md"><span class="ph">差别留在内部，</span><span class="ph">操作保持一致</span></p></div></div>
+<div class="head"><h3 class="lg"><span class="ph">每一页都用同一套骨架</span></h3><p class="body">定位和工具选择做的事完全不同，但看的位置和操作的位置不变。点击之后页面变化越小，用户越有把握。</p></div>
+<figure><div class="anat"><div class="shot"><img src="img/positioning.webp" width="1920" height="1080" loading="lazy" alt="定位页：顶部 4 个步骤，左侧相机画面，右侧定位列表和测试区，底部设备状态" /></div><i style="left:28%;top:5.6%;width:44.5%;height:4.8%"><b class="end">在哪一步</b></i><i style="left:0.6%;top:11.6%;width:68.4%;height:82.8%"><b>看图</b></i><i style="left:70%;top:11%;width:29.6%;height:88.4%"><b>操作</b></i><i style="left:0.6%;top:95.4%;width:68.4%;height:4.2%"><b>设备状态</b></i></div><figcaption class="note">定位页。零件上的编码已模糊处理。</figcaption></figure>
+    </div></section>
+
+    <section class="board light"><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">去掉一步，</span><span class="ph">其余的还在原位</span></h3><p class="body">工具按用法分类，不按算法原理。同一类用法相同，学会一个，其他的就容易上手。</p></div>
+<div><div class="flow"><div>学习型<small>分类、分割、计数</small></div><div class="">画框</div><div class="key">标注并训练<small>图片用来教 AI</small></div><div class="">设判定规则</div><div class="">测试</div></div><div class="flow"><div>规则型<small>读码、OCR、测量、定位</small></div><div class="">画框</div><div class="gone">不需要</div><div class="">设判定规则</div><div class="">测试<small>图片只用来验证</small></div></div></div>
+<div class="g2"><figure class=""><div class="shot"><img src="img/label.webp" width="1100" height="720" loading="lazy" alt="标注界面：用户在零件图片上圈出两处划伤" /></div><figcaption class="note">学习型工具：用户圈出划伤，告诉 AI 要找什么</figcaption></figure><figure class=""><div class="shot"><img src="img/result.webp" width="1150" height="622" loading="lazy" alt="检测结果：相机在零件上标出划伤，结果为 NG" /></div><figcaption class="note">训练后，相机自己找出划伤，判 NG</figcaption></figure></div>
+<p class="body">规则型工具不列出一排图片。列出来，用户会以为每一张都要标注。</p>
+    </div></section>
+
+    <section class="board deep"><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">能少一个模式，</span><span class="ph">就少一个</span></h3><p class="body">定位时，反光和文字这类地方不该参与匹配。用户不需要知道自己处在哪个模式。</p></div>
+<div class="g2"><div class="card"><span class="chip">常见做法</span><h3 style="margin-top:1.25rem">“添加 / 排除”来回切换</h3><p>每画一笔之前，先想清楚现在是哪个模式。</p></div><div class="card hot"><span class="chip" style="--card2:#17131f;--fg:#fff">我的做法</span><h3 style="margin-top:1.25rem">画出来的就是有效区域</h3><p>不要的地方，用橡皮擦擦掉。</p></div></div>
+    </div></section>
+
+    <section class="board violet" id="need-2"><div class="w">
+<div class="open"><span class="open__n num" aria-hidden="true">2</span><div><h2 class="lg"><span class="ph">说清要查什么，</span><span class="ph">就能配出检测</span></h2><blockquote class="story"><b>当</b>我第一次给一个零件配检测，只知道要查什么、不知道该用哪个工具时，<b>我希望</b>软件帮我选好工具，再告诉我下一步做什么，<b>这样我就能</b>自己把检测跑起来，<b>而不是</b>先去学视觉知识，或者等懂视觉的工程师来配。<cite>第一次使用 DeteX 的产线工程师</cite></blockquote></div></div>
+<div class="turn"><div><h4>算法难在哪</h4><p class="body">用户说的是“有没有划伤”，算法要的是工具类型、检测区域、训练图片和判定阈值。</p></div><svg viewBox="0 0 56 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 12h52M43 2l10 10-10 10"/></svg><div><h4>我的设计</h4><p class="md"><span class="ph">翻译交给系统，</span><span class="ph">用户只管确认</span></p></div></div>
+    </div></section>
+
+    <section class="board "><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">把算法的先后依赖，</span><span class="ph">排成 4 步</span></h3><p class="body">这个顺序就是算法之间的依赖关系。用户照着走，不需要先理解它。</p></div>
+<ol class="path"><li><strong>成像</strong><p>图拍不清，后面的检测都不准。</p></li><li><strong>定位</strong><p>零件会移动，检测框要先跟上。</p></li><li><strong>工具选择</strong><p>图清楚、位置对了，才轮到检测。</p></li><li><strong>通信</strong><p>结果可信了，再发给产线。</p></li></ol>
+    </div></section>
+
+    <section class="board light"><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">把工程师的经验，</span><span class="ph">写成一句提示</span></h3><p class="body">懂视觉的人知道不同算法要画不同的框，新手不知道。所以每种工具在画框时，都有自己的一句提示。</p></div>
+<div class="g3"><div class="card dia"><div class="g2 keep"><div><svg viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="50" r="20" fill="#5b4a94"/><path d="M12 88l16-14 14 14zM92 84h16v-16H92z" fill="#b8b0c9"/><rect x="36" y="26" width="48" height="48" rx="2" fill="none" stroke="#1f9d6b" stroke-width="4"/></svg><p class="tag"><span class="chip ok">对</span></p></div><div><svg viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="50" r="20" fill="#5b4a94"/><path d="M12 88l16-14 14 14zM92 84h16v-16H92z" fill="#b8b0c9"/><rect x="6" y="10" width="108" height="84" rx="2" fill="none" stroke="#d93f3f" stroke-width="4"/></svg><p class="tag"><span class="chip ng">错</span></p></div></div><h3>分类</h3><p>只框要分类的对象，框进背景会影响判定</p></div><div class="card dia"><div class="g2 keep"><div><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="14" y="16" width="92" height="68" rx="8" fill="#a79bc9"/><path d="M30 36l18 10M74 66l16-8" stroke="#3b2a6b" stroke-width="4" stroke-linecap="round"/><rect x="8" y="10" width="104" height="80" rx="2" fill="none" stroke="#1f9d6b" stroke-width="4"/></svg><p class="tag"><span class="chip ok">对</span></p></div><div><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="14" y="16" width="92" height="68" rx="8" fill="#a79bc9"/><path d="M30 36l18 10M74 66l16-8" stroke="#3b2a6b" stroke-width="4" stroke-linecap="round"/><rect x="24" y="28" width="30" height="24" rx="2" fill="none" stroke="#d93f3f" stroke-width="4"/></svg><p class="tag"><span class="chip ng">错</span></p></div></div><h3>分割</h3><p>框住所有可能出现缺陷的区域，不只是当前这几处</p></div><div class="card dia"><div class="g2 keep"><div><svg viewBox="0 0 120 100" aria-hidden="true"><circle cx="28" cy="34" r="10" fill="#5b4a94"/><circle cx="28" cy="66" r="10" fill="#5b4a94"/><circle cx="60" cy="34" r="10" fill="#5b4a94"/><circle cx="60" cy="66" r="10" fill="#5b4a94"/><circle cx="92" cy="34" r="10" fill="#5b4a94"/><circle cx="92" cy="66" r="10" fill="#5b4a94"/><rect x="10" y="16" width="100" height="68" rx="2" fill="none" stroke="#1f9d6b" stroke-width="4"/></svg><p class="tag"><span class="chip ok">对</span></p></div><div><svg viewBox="0 0 120 100" aria-hidden="true"><circle cx="28" cy="34" r="10" fill="#5b4a94"/><circle cx="28" cy="66" r="10" fill="#5b4a94"/><circle cx="60" cy="34" r="10" fill="#5b4a94"/><circle cx="60" cy="66" r="10" fill="#5b4a94"/><circle cx="92" cy="34" r="10" fill="#5b4a94"/><circle cx="92" cy="66" r="10" fill="#5b4a94"/><rect x="10" y="16" width="82" height="68" rx="2" fill="none" stroke="#d93f3f" stroke-width="4"/></svg><p class="tag"><span class="chip ng">错</span></p></div></div><h3>计数</h3><p>框住全部目标，别让框线切断边上的</p></div><div class="card dia"><div class="g2 keep"><div><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="40" y="30" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="48" y="30" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="56" y="30" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="72" y="30" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="40" y="38" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="56" y="38" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="64" y="38" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="40" y="46" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="48" y="46" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="64" y="46" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="72" y="46" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="48" y="54" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="56" y="54" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="72" y="54" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="40" y="62" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="56" y="62" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="64" y="62" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="72" y="62" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="26" y="16" width="68" height="68" rx="2" fill="none" stroke="#1f9d6b" stroke-width="4"/></svg><p class="tag"><span class="chip ok">对</span></p></div><div><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="40" y="30" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="48" y="30" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="56" y="30" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="72" y="30" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="40" y="38" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="56" y="38" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="64" y="38" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="40" y="46" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="48" y="46" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="64" y="46" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="72" y="46" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="48" y="54" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="56" y="54" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="72" y="54" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="40" y="62" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="56" y="62" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="64" y="62" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="72" y="62" width="8.3" height="8.3" fill="#3b2a6b"/><rect x="40" y="30" width="40" height="40" rx="2" fill="none" stroke="#d93f3f" stroke-width="4"/></svg><p class="tag"><span class="chip ng">错</span></p></div></div><h3>读码</h3><p>框住完整的码，四周留出空白</p></div><div class="card dia"><div class="g2 keep"><div><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="60" y="12" width="60" height="76" fill="#8d7dc0"/><path d="M60 12v76" stroke="#3b2a6b" stroke-width="3"/><rect x="40" y="20" width="42" height="60" rx="2" fill="none" stroke="#1f9d6b" stroke-width="4"/></svg><p class="tag"><span class="chip ok">对</span></p></div><div><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="60" y="12" width="60" height="76" fill="#8d7dc0"/><path d="M60 12v76" stroke="#3b2a6b" stroke-width="3"/><rect x="60" y="20" width="42" height="60" rx="2" fill="none" stroke="#d93f3f" stroke-width="4"/></svg><p class="tag"><span class="chip ng">错</span></p></div></div><h3>测量</h3><p>框住完整的边缘，两侧留出余量</p></div><div class="card dia"><div class="g2 keep"><div><svg viewBox="0 0 120 100" aria-hidden="true"><text x="60" y="60" text-anchor="middle" font-size="26" font-weight="600" font-family="Inter,sans-serif" fill="#3b2a6b">LOT 27</text><rect x="6" y="32" width="108" height="36" rx="2" fill="none" stroke="#1f9d6b" stroke-width="4"/></svg><p class="tag"><span class="chip ok">对</span></p></div><div><svg viewBox="0 0 120 100" aria-hidden="true"><text x="60" y="60" text-anchor="middle" font-size="26" font-weight="600" font-family="Inter,sans-serif" fill="#3b2a6b">LOT 27</text><rect x="22" y="32" width="70" height="36" rx="2" fill="none" stroke="#d93f3f" stroke-width="4"/></svg><p class="tag"><span class="chip ng">错</span></p></div></div><h3>OCR</h3><p>框住全部字符，四周留少量余量</p></div></div>
+    </div></section>
+
+    <section class="board "><div class="w">
+<div class="g2 split"><div><h3 class="lg"><span class="ph">哪些是用户画的，</span><span class="ph">哪些是算法找到的，</span><span class="ph">分清楚</span></h3><p class="body" style="margin-top:1.5rem">结果不准时，用户就知道该去调范围，而不是去拖那个圆。</p></div><figure class="dia"><svg viewBox="0 0 640 360" aria-hidden="true"><rect width="640" height="360" fill="#1b1428"/><circle cx="250" cy="180" r="112" fill="#4a3d6e"/><circle cx="250" cy="180" r="140" fill="none" stroke="#c8b4ff" stroke-width="3" stroke-dasharray="9 7"/><circle cx="250" cy="180" r="84" fill="#1b1428" stroke="#c8b4ff" stroke-width="3" stroke-dasharray="9 7"/><rect x="243" y="33" width="14" height="14" fill="#fff" stroke="#6b4fd8" stroke-width="3"/><rect x="383" y="173" width="14" height="14" fill="#fff" stroke="#6b4fd8" stroke-width="3"/><rect x="243" y="313" width="14" height="14" fill="#fff" stroke="#6b4fd8" stroke-width="3"/><rect x="103" y="173" width="14" height="14" fill="#fff" stroke="#6b4fd8" stroke-width="3"/><circle cx="250" cy="180" r="112" fill="none" stroke="#3ddc97" stroke-width="5"/><path d="M349 81L420 62M362 180" stroke="#c8b4ff" stroke-width="2"/><path d="M361 200L420 250" stroke="#3ddc97" stroke-width="2"/><g font-family="Inter,sans-serif" font-size="28" font-weight="500"><text x="430" y="60" fill="#c8b4ff">搜索范围</text><text x="430" y="92" fill="#aaa5b3" font-size="21">用户画的，可以拖</text><text x="430" y="254" fill="#3ddc97">找到的圆</text><text x="430" y="286" fill="#aaa5b3" font-size="21">算法给的，不能拖</text></g></svg><figcaption class="note">测量一个圆时的示意</figcaption></figure></div>
+<p class="md">再往前一步，用户可以直接说一句话开始配置，见 <a href="../linx/index.html">LinX</a>。</p>
+    </div></section>
+
+    <section class="board light" id="need-3"><div class="w">
+<div class="open"><span class="open__n num" aria-hidden="true">3</span><div><h2 class="lg"><span class="ph">改判定之前，</span><span class="ph">先知道会怎么判</span></h2><blockquote class="story"><b>当</b>我要调整判定规则时，<b>我希望</b>在生效之前看到哪些零件的结果会变，<b>这样我就能</b>放心确认，<b>而不是</b>改完就上线，等出了误判才发现设错了。<cite>对检测结果负责的工程师或质检员</cite></blockquote></div></div>
+<div class="turn"><div><h4>算法难在哪</h4><p class="body">算法给出的是置信度和像素面积，用户关心的是零件能不能放行。阈值差一点，结果就可能反过来。</p></div><svg viewBox="0 0 56 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 12h52M43 2l10 10-10 10"/></svg><div><h4>我的设计</h4><p class="md"><span class="ph">上线之前，</span><span class="ph">先让用户看到后果</span></p></div></div>
+<div class="head"><h3 class="lg"><span class="ph">先用旧图测一遍</span></h3><p class="body">只看良率变了多少还不够，所以结果单独列出改判的图片，每张都写明原因。</p></div>
+<div class="g2"><div class="ui"><p class="big" style="font-size:clamp(2.5rem,6vw,5rem)"><span style="color:#11724c">OK</span> → <span style="color:#bb2525">NG</span></p><p class="md" style="margin-top:1.5rem"><code>Feature_5 area 4,823 px² &gt; 4,000</code></p><p class="dim" style="margin-top:.4rem">这张图被改判，因为面积超过了新的上限。</p></div><div class="ui"><p class="big" style="font-size:clamp(2.5rem,6vw,5rem)"><span style="color:#bb2525">NG</span> → <span style="color:#11724c">OK</span></p><p class="md" style="margin-top:1.5rem">反方向的改判更要看</p><p class="dim" style="margin-top:.4rem">原来拦下的零件，改完规则就会放行。</p></div></div>
+    </div></section>
+
+    <section class="board "><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">哪些改动会让 AI 失效，</span><span class="ph">提前说</span></h3><p class="body">用户不知道哪些改动会影响模型，就会什么都不敢改。所以我把改动分成两类。</p></div>
+<div class="g2"><div class="card"><h3 class="lg">放心改</h3><p class="md">改名、改颜色、启用或停用</p></div><div class="card hot"><h3 class="lg">要重新训练</h3><p class="md">改检测区域、改训练图片</p><p>改之前会提示：<code>Changing the ROI will discard the trained model.</code></p></div></div>
+<p class="body">配置时的测试结果不会发给产线控制器，也不计入产线数据，否则可能触发剔除动作。用户可以放心多试几次。</p>
+    </div></section>
+
+    <section class="board deep" id="need-4"><div class="w">
+<div class="open"><span class="open__n num" aria-hidden="true">4</span><div><h2 class="lg"><span class="ph">换了零件、换了人，</span><span class="ph">检测条件不变</span></h2><blockquote class="story"><b>当</b>同一台相机要换一种零件生产，而当初配置的人不在现场时，<b>我希望</b>每个项目记住自己的检测条件，条件不对时直接告诉我，<b>这样我就能</b>让每个零件都在训练时的条件下检测，<b>而不是</b>靠上一个人口头交代。<cite>检多种零件的操作员或集成商</cite></blockquote></div></div>
+<div class="turn"><div><h4>算法难在哪</h4><p class="body">算法准不准，和训练时的图片、检测区域、定位都有关。这些条件如果只有配置的人知道，换个人就容易出错。</p></div><svg viewBox="0 0 56 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 12h52M43 2l10 10-10 10"/></svg><div><h4>我的设计</h4><p class="md"><span class="ph">把算法的前提条件，</span><span class="ph">放到界面上</span></p></div></div>
+<div class="g2 split"><div><h3 class="lg"><span class="ph">接手的人，</span><span class="ph">一眼看到现在的状态</span></h3><p class="body" style="margin-top:1.5rem">跟着同一个定位走的工具收在一组。定位没找到时，哪些工具受影响，也看得出来。</p></div><div class="ui rise"><div style="border:1px solid #e7e5ec;padding:1em;margin-top:0"><p class="row"><strong>Locator_1</strong><span style="color:#a84a00">Not Found</span></p><p class="row" style="border:1px solid #e7e5ec;padding:.7em .9em;margin-top:.7em"><span>Q code<br><span class="dim">Segmentation</span></span><span style="background:#fdecec;color:#b42323;padding:.1em .5em">Not Trained</span></p><p class="row" style="border:1px solid #e7e5ec;padding:.7em .9em;margin-top:.7em"><span>Text OCR<br><span class="dim">OCR</span></span></p></div><div style="border:2px solid #6654c0;padding:1em;margin-top:.8em"><p class="row"><strong>Locator_2</strong><span style="color:#11724c">Position Found</span></p><p class="row" style="border:1px solid #e7e5ec;padding:.7em .9em;margin-top:.7em"><span>Bottom<br><span class="dim">Classification</span></span><span style="background:#fdecec;color:#b42323;padding:.1em .5em">Not Trained</span></p></div></div></div>
+    </div></section>
+
+    <section class="board light"><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">算法的前提，</span><span class="ph">写成一句话</span></h3><p class="body">检测区域没有绑定定位时，只显示“未绑定”，用户不知道后果。</p></div>
+<div class="g2"><div class="card" style="--card:#dcd6ea"><p>原本容易写成</p><p class="lg" style="color:var(--sub)"><s>未绑定</s></p></div><div class="card" style="--card:#17131f;--fg:#fff;--sub:#c9c3d6;color:#fff"><p>界面写的是</p><p class="md" style="color:#fff">ROI stays fixed to the frame — will not follow if the part shifts.</p></div></div>
+<div class="head"><h3 class="lg"><span class="ph">每个人只碰</span><span class="ph">自己该碰的部分</span></h3><p class="body">产品分成三块。操作员可以跑机、查看，但改不了配置，不用担心点错。</p></div>
+<div class="g3"><div class="card "><h3>编程</h3><p>工程师在这里配置检测</p></div><div class="card "><h3>运行</h3><p>操作员在这里跑机、查看结果</p></div><div class="card "><h3>产线数据</h3><p>回头查每个零件是怎么判的</p></div></div>
+<p class="body">断电或断网后重新打开，软件停在暂停状态，写明几点停的，让用户选择恢复或停止。它不会自动继续，因为相机可能已经被搬到了另一条线。</p>
+    </div></section>
+
+    <section class="board " id="need-5"><div class="w">
+<div class="open"><span class="open__n num" aria-hidden="true">5</span><div><h2 class="lg"><span class="ph">判了 NG，</span><span class="ph">能找到哪一段出了问题</span></h2><blockquote class="story"><b>当</b>产线突然连续判 NG 时，<b>我希望</b>看到问题出在图像、定位、工具还是规则，<b>这样我就能</b>只改出错的那一段，尽快恢复生产，<b>而不是</b>把所有设置挨个试一遍。<cite>来现场排查的支持工程师或产线工程师</cite></blockquote></div></div>
+<div class="turn"><div><h4>算法难在哪</h4><p class="body">一个 NG 可能来自四个地方：图没拍好、定位没找到、模型没认对、规则设错了。用户只看到最后的 NG。</p></div><svg viewBox="0 0 56 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 12h52M43 2l10 10-10 10"/></svg><div><h4>我的设计</h4><p class="md"><span class="ph">把判定过程摊开，</span><span class="ph">让用户找到出错的那一段</span></p></div></div>
+<figure class="rise"><div class="shot"><img src="img/run.webp" width="1306" height="916" loading="lazy" alt="跑机画面：顶部显示 NG，图上标出各工具的区域、结果和算法找到的特征" /></div><figcaption class="note">跑机画面，设计稿</figcaption></figure>
+    </div></section>
+
+    <section class="board deep"><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">结果分四层，</span><span class="ph">先看结论，</span><span class="ph">再看原因</span></h3><p class="body">全部平铺，谁也看不清。结论一直在最上面，点选一个工具，它的结果高亮，其他变淡。</p></div>
+<div class="g2 split"><div class="stack" aria-hidden="true"><div></div><div></div><div></div><div></div></div><ol class="layers"><li style="--c:#d93f3f"><div><strong>结论</strong><br><span>这个零件是 OK 还是 NG</span></div></li><li style="--c:#6b4fd8"><div><strong>工具</strong><br><span>哪个工具判了 NG</span></div></li><li style="--c:#8f7ae6"><div><strong>特征</strong><br><span>算法在图上找到了什么</span></div></li><li style="--c:#ffffff40"><div><strong>数值</strong><br><span>具体数值和判定条件</span></div></li></ol></div>
+    </div></section>
+
+    <section class="board light"><div class="w">
+<div class="g2 split"><div><h3 class="lg"><span class="ph">类别认对了，</span><span class="ph">为什么还是 NG？</span></h3><p class="body" style="margin-top:1.5rem">因为置信度只有 82%，没到要求的 85%。原因列成一张表，工程师不用猜，就知道该去看训练图片或阈值。</p></div><div class="ui"><p class="row" style="margin-bottom:1em"><strong>Tool result</strong><span class="pill ng">NG</span></p><table><thead><tr><th>Criteria</th><th>Detected</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Threshold</td><td><strong>82%</strong></td><td>&gt; 85%</td><td style="color:#bb2525"><strong>NG</strong></td></tr><tr><td>OK Set</td><td>Pear</td><td>Pear, Apple</td><td style="color:#11724c"><strong>OK</strong></td></tr></tbody></table></div></div>
+<div class="head"><h3 class="lg"><span class="ph">“没测成”和“测出不良”，</span><span class="ph">分开记录</span></h3><p class="body">定位没找到零件时，检测其实没有完成。和真正的缺陷记成同一种 NG，缺陷统计就不可信了。</p></div>
+<div class="g2"><div class="card "><h3>相机没找到零件</h3><p>该检查位置、光线和定位设置</p></div><div class="card hot"><h3>零件确实有问题</h3><p>该剔除零件，再查产线工艺</p></div></div>
+<p class="body">发给产线的信号、产线数据和回测，都能区分这两种情况。</p>
+    </div></section>
+
+    <section class="board violet"><div class="w">
+<div class=""><h2 class="xl"><span class="ph">先定规则，</span><span class="ph">再画界面</span></h2></div>
+<p class="md">现场收集到的都是具体场景。逐个满足，产品会越来越难维护。我先找共性、定规则，让一条规则覆盖多个场景，再落到每一页。</p>
+<div class="g2"><div class="card"><h3>按钮置灰，必须写原因</h3><p>例如 <code>Train all tools first.</code></p></div><div class="card"><h3>动作没完成，先停用其他操作</h3><p>避免用户画到一半就跑到别处。</p></div><div class="card"><h3>连续点击，只执行一次</h3><p>训练、保存这类按钮都要防止重复触发。</p></div><div class="card"><h3>不把算法的报错直接丢给用户</h3><p>先说发生了什么、该怎么办：<code>Training failed. Image size mismatch. Retake images.</code> 原始报错收进详情，留给工程师。</p></div></div>
+<p class="body">规则和组件库一起交付给开发。开发完成后，我再对照设计稿走查，逐条修改。</p>
+    </div></section>
+
+    <section class="board "><div class="w">
+<div class=""><h2 class="lg"><span class="ph">有意不做的事</span></h2></div>
+<ul class="strike"><li><s>多放一点，总有人用得上</s><span>每页先写清用户要确认的三四件事，对应不上的不放</span></li><li><s>面板里再重复一遍参数</s><span>画布上能直接拖的，只留画布上那一处</span></li><li><s>先做出来，看看再说</s><span>不确定的功能直接砍掉</span></li></ul>
+    </div></section>
+
+    <section class="board deep"><div class="w"><a class="next" href="../linx/index.html"><p class="sub md">下一个项目：LinX</p><h2 class="xl"><span class="ph">AI 替你配置，</span><span class="ph">由你来确认 →</span></h2></a></div></section>
   </main>
 
   <footer class="site-footer">

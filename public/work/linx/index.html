@@ -11,7 +11,7 @@
   <meta property="og:title" content="LinX：AI 替你配置，由你来确认 — Tombo" />
   <meta property="og:description" content="LinX 是 DeteX 智能相机里的智能体。这个案例讲我如何设计它的交互：先给草稿、说清后果、确认后才生效。" />
   <meta property="og:url" content="https://tombo886.github.io/work/linx/" />
-  <meta property="og:image" content="https://tombo886.github.io/work/linx/img/threshold.webp" />
+  <meta property="og:image" content="https://tombo886.github.io/work/linx/img/cover.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preload" href="../../fonts/inter/InterVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../../css/tokens.css" />
@@ -36,70 +36,70 @@
   </header>
 
   <main id="main-content">
-<header class="case-hero">
-      <a class="case-back" href="../../index.html#work">← Work</a>
-      <h1><span>AI 替你配置，</span><span>由你来确认</span></h1>
-      <p class="case-lead">LinX 是 DeteX 智能相机里的智能体。用户用一句话说出要检测什么，它选好工具、写好判定规则，再带着用户把剩下的步骤做完。我负责它的交互设计。</p>
-      <dl class="case-facts">
-        <div><dt>角色</dt><dd>交互设计</dd></div>
-        <div><dt>所属产品</dt><dd><a href="../detex/index.html">DeteX AI 智能相机</a></dd></div>
-        <div><dt>阶段</dt><dd>内部演示</dd></div>
-        <div><dt>年份</dt><dd><time datetime="2026">2026</time></dd></div>
-      </dl>
-    </header>
+<header class="board hero hero--split"><div class="w">
+      <div>
+        <a class="hero__back" href="../../index.html#work">← Work</a>
+        <h1 class="xl"><span class="ph">AI 替你配置，</span><span class="ph">由你来确认</span></h1>
+        <p class="hero__lead md">LinX 是 DeteX 智能相机里的智能体。用户用一句话说出要检测什么，它选好工具、写好判定规则，再带着用户把剩下的步骤做完。</p>
+      </div>
+      <figure class="tilt"><div class="ui chat"><p class="me">I want there to exactly be two parts.</p><p class="bot">I drafted an inspection plan with the Count tool.<br><strong>Review the draft below; nothing is created until you confirm.</strong></p><div class="plan"><p class="row"><strong>Create an inactive draft</strong><span class="pill wait">Ready for review</span></p><p class="dim" style="margin-top:.6em">What will change</p><ol><li>Create project “LinX draft”</li><li>Create tool Count part</li><li>Name the items of Count part: part</li><li>Judgement OK/NG: Quantity = 2 pcs → OK, otherwise NG</li></ol><p style="display:flex;gap:.6em;flex-wrap:wrap"><span class="btn-a">Create draft project</span><span class="btn-b">Keep plan, create later</span></p></div></div></figure>
+    </div></header>
 
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="ph">AI 做得越多，</span><span class="ph">用户越不放心</span></h2></div>
-      <div class="chapter__body"><blockquote class="story"><b>当</b>我第一次给一个零件配检测，不知道该用哪个工具时，<b>我希望</b>用自己的话说出要求，由软件选好工具、写好规则，<b>这样我就能</b>自己把检测跑起来，<b>而不是</b>等懂视觉的工程师来配。<cite>第一次使用 DeteX 的产线工程师</cite></blockquote><blockquote class="story"><b>当</b>我要调整判定阈值时，<b>我希望</b>在生效之前看到改了哪里、边界上的零件会怎么判，<b>这样我就能</b>放心确认，<b>而不是</b>等出了误判才发现设错了。<cite>对检测结果负责的工程师或质检员</cite></blockquote><p>这两个诉求互相拉扯。AI 替用户做得越多，用户越不清楚设置是怎么来的。而产线上的配置错了，会放走坏件。</p></div>
-    </section>
-    <section class="statement">
-      <h2>可以替用户写，不能替用户决定</h2>
-      <p>LinX 负责把用户的话翻译成相机的配置，决定权留给用户。它也不能成为另一套软件：具体操作仍然发生在用户认识的页面上，已经会的操作不会失效。</p>
-    </section>
+    <section class="board "><div class="w">
+<dl class="facts"><div><dt>角色</dt><dd>交互设计</dd></div><div><dt>所属产品</dt><dd><a href="../detex/index.html">DeteX AI 智能相机</a></dd></div><div><dt>阶段</dt><dd>内部演示</dd></div><div><dt>年份</dt><dd><time datetime="2026">2026</time></dd></div></dl>
+    </div></section>
 
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="ph">同样一句话，</span><span class="ph">先判断有多大把握</span></h2></div>
-      <div class="chapter__body"><p>有把握，给一份待确认的草稿。拿不准，先问。做不到，直接说，并告诉用户去哪里做。</p><table class="case-table"><thead><tr><th scope="col">用户说</th><th scope="col">LinX 怎么理解</th><th scope="col">给用户什么</th></tr></thead><tbody><tr><td>要正好两个零件</td><td data-l="LinX 怎么理解">计数工具，数量等于 2</td><td data-l="给用户什么">一份待确认的草稿</td></tr><tr><td>扫二维码，和 ABCDE 比对</td><td data-l="LinX 怎么理解">读码工具，内容等于 ABCDE</td><td data-l="给用户什么">一份待确认的草稿</td></tr><tr><td>破损的阈值改成面积大于 20</td><td data-l="LinX 怎么理解">修改当前项目的判定规则</td><td data-l="给用户什么">改动前后的对比和边界结果</td></tr><tr><td>找出大于等于 30 mm 的划伤</td><td data-l="LinX 怎么理解">分割工具，但 30 mm 指长度还是面积？</td><td data-l="给用户什么">一个追问</td></tr><tr><td>量二维码的角到零件边缘的距离</td><td data-l="LinX 怎么理解">测量工具，需要在图上手动放置</td><td data-l="给用户什么">原因和手动入口</td></tr></tbody></table></div>
-    </section>
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="chapter__no num">1</span><span class="ph">先给草稿，</span><span class="ph">确认后才创建</span></h2></div>
-      <div class="chapter__body">
-<p>用户说要正好两个零件，LinX 选出计数工具，列出将要创建的项目、工具和判定规则。草稿上写明：确认之前，什么都不会创建。</p><figure class="fig-narrow"><img src="img/draft.webp" width="470" height="285" loading="lazy" alt="LinX 的草稿：将要创建的项目、计数工具和判定规则，下面有创建草稿项目和稍后创建两个按钮" /></figure></div>
-    </section>
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="chapter__no num">2</span><span class="ph">不替用户操作，</span><span class="ph">指给用户看</span></h2></div>
-      <div class="chapter__body">
-<p>草稿创建后，侧栏列出 6 个步骤，LinX 已经完成其中 2 步。当前这一步标黄，点 <code>Show me the next step</code>，原页面上对应的按钮会高亮闪烁。</p>
-<p>用户跟着走一遍，学会的是 DeteX 本身。下次不用 LinX，也能自己做。</p><figure class="fig-narrow"><img src="img/steps.webp" width="450" height="420" loading="lazy" alt="侧栏里的 6 个配置步骤，已完成 2 步，当前步骤标黄" /></figure></div>
-    </section>
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="chapter__no num">3</span><span class="ph">改设置时，</span><span class="ph">把后果说清楚</span></h2></div>
-      <div class="chapter__body">
-<p>用户要把破损的面积阈值从 10 改到 20。阈值只是一个数字，用户真正想知道的是：刚好在边界上的零件，会怎么判？所以 LinX 直接写出来：20 px² 判 OK，21 px² 判 NG。</p><figure class="fig-narrow"><img src="img/threshold.webp" width="574" height="310" loading="lazy" alt="LinX 列出改动前后的规则，以及 19、20、21 平方像素分别怎么判" /></figure>
+    <section class="board light"><div class="w">
+<div class=""><h2 class="xl"><span class="ph">AI 做得越多，</span><span class="sub"><span class="ph">用户越不放心</span></span></h2></div>
+<div class="g2"><div class="card"><h3>想少做一点</h3><blockquote class="story"><b>当</b>我第一次给一个零件配检测，不知道该用哪个工具时，<b>我希望</b>用自己的话说出要求，由软件选好工具、写好规则，<b>这样我就能</b>自己把检测跑起来，<b>而不是</b>等懂视觉的工程师来配。<cite>第一次使用 DeteX 的产线工程师</cite></blockquote></div><div class="card"><h3>想多看清一点</h3><blockquote class="story"><b>当</b>我要调整判定阈值时，<b>我希望</b>在生效之前看到改了哪里、边界上的零件会怎么判，<b>这样我就能</b>放心确认，<b>而不是</b>等出了误判才发现设错了。<cite>对检测结果负责的工程师或质检员</cite></blockquote></div></div>
+<p class="md">这两个诉求互相拉扯。AI 替用户做得越多，用户越不清楚设置是怎么来的。而产线上的配置错了，会放走坏件。</p>
+    </div></section>
+
+    <section class="board violet"><div class="w">
+<div class=""><h2 class="xl"><span class="ph">可以替用户写，</span><span class="sub"><span class="ph">不能替用户决定</span></span></h2></div>
+<p class="md">LinX 负责把用户的话翻译成相机的配置，决定权留给用户。它也不能成为另一套软件：具体操作仍然发生在用户认识的页面上，已经会的操作不会失效。</p>
+    </div></section>
+
+    <section class="board "><div class="w">
+<div class=""><h2 class="lg"><span class="ph">先判断有多大把握，</span><span class="sub"><span class="ph">再决定怎么回答</span></span></h2></div>
+<div class="g3"><div class="card hot" style="display:flex;flex-direction:column;gap:1.5rem"><h3 class="lg">有把握</h3><p class="md" style="color:var(--fg);flex:1">“要正好两个零件”</p><p style="border-top:1px solid;padding-top:1rem">计数工具，数量等于 2。给一份待确认的草稿。</p></div><div class="card " style="display:flex;flex-direction:column;gap:1.5rem"><h3 class="lg">拿不准</h3><p class="md" style="color:var(--fg);flex:1">“找出大于等于 30 mm 的划伤”</p><p style="border-top:1px solid;padding-top:1rem">30 mm 指长度、宽度还是面积？先问清楚。</p></div><div class="card " style="display:flex;flex-direction:column;gap:1.5rem"><h3 class="lg">做不到</h3><p class="md" style="color:var(--fg);flex:1">“量二维码的角到零件边缘的距离”</p><p style="border-top:1px solid;padding-top:1rem">测量要在图上手动放置。说明原因，给出入口。</p></div></div>
+    </div></section>
+
+    <section class="board light"><div class="w">
+<div class="g2 split"><div><h2 class="lg"><span class="ph">先给草稿，</span><span class="ph">确认后才创建</span></h2><p class="body" style="margin-top:1.5rem">用户说要正好两个零件，LinX 选出计数工具，列出将要创建的项目、工具和判定规则。</p><p class="md" style="margin-top:1.5rem"><mark>确认之前，什么都不会创建。</mark></p></div><figure class="rise"><div class="ui"><div class="plan"><p class="row"><strong>Create an inactive draft</strong><span class="pill wait">Ready for review</span></p><p class="dim" style="margin-top:.6em">What will change</p><ol><li>Create project “LinX draft”</li><li>Create tool Count part</li><li>Name the items of Count part: part</li><li>Judgement OK/NG: Quantity = 2 pcs → OK, otherwise NG</li></ol><p style="display:flex;gap:.6em;flex-wrap:wrap"><span class="btn-a">Create draft project</span><span class="btn-b">Keep plan, create later</span></p></div></div><figcaption class="note">按演示界面重绘</figcaption></figure></div>
+    </div></section>
+
+    <section class="board deep"><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">不替用户操作，</span><span class="ph">指给用户看</span></h3><p class="body">草稿创建后，侧栏列出 6 个步骤，LinX 已经完成其中 2 步。用户跟着走一遍，学会的是 DeteX 本身，下次不用 LinX 也能自己做。</p></div>
+<div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));align-items:center"><figure><div class="ui"><p class="row"><strong>Inspection setup</strong><span class="dim">2 of 6 steps done</span></p><ol class="steps"><li><span>1. Create the draft project</span><span class="pill done">Done</span></li><li class="now"><span>2. Draw the ROI of the Count tool<br><span class="btn-b" style="margin-top:.6em">Show me the next step</span></span><span class="pill wait">Next</span></li><li><span>3. Capture images</span><span class="pill todo">To do</span></li><li><span>4. Label the images and train</span><span class="pill todo">After step 3</span></li><li><span>5. Set the Judgement OK/NG</span><span class="pill done">Done</span></li><li><span>6. Test on good and bad parts</span><span class="pill todo">To do</span></li></ol></div><figcaption class="note">当前这一步标黄。按演示界面重绘</figcaption></figure><figure><div class="anat"><div class="shot"><div style="width:190%;margin-left:-90%"><img src="../detex/img/tools.webp" width="1920" height="1080" loading="lazy" alt="DeteX 工具选择页，右侧工具列表里的 Edit 按钮被高亮" /></div></div><span class="spot"></span></div><figcaption class="note">点“Show me the next step”，原页面上的按钮会高亮闪烁。高亮为示意</figcaption></figure></div>
+    </div></section>
+
+    <section class="board light"><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">改设置时，</span><span class="ph">把后果说清楚</span></h3><p class="body">用户要把破损的面积阈值从 10 改到 20。他真正想知道的是：刚好在边界上的零件，会怎么判？</p></div>
 <div class="demo" id="demo">
-  <label for="area"><span>拖动试试：破损面积</span><output class="num" id="area-out" for="area">20 px²</output></label>
-  <input id="area" type="range" min="5" max="30" step="1" value="20" />
-  <dl aria-live="polite">
+  <label for="area"><span class="md">拖动试试：破损面积</span><output class="num" id="area-out" for="area">20 px²</output></label>
+  <div class="zone"><div aria-hidden="true" style="grid-template-columns:5.5fr 10fr 9.5fr"><span>一直 OK</span><span>NG 变 OK</span><span>一直 NG</span></div>
+  <input id="area" type="range" min="5" max="30" step="1" value="20" /></div>
+  <dl class="g2 keep" aria-live="polite">
     <div><dt>原来：大于 10 判 NG</dt><dd id="v-old" data-v="NG">NG</dd></div>
     <div><dt>改后：大于 20 判 NG</dt><dd id="v-new" data-v="OK">OK</dd></div>
   </dl>
-  <p id="demo-note">这个零件的结果会从 NG 变成 OK。</p>
+  <p class="md" id="demo-note" style="margin-top:1.5rem">这个零件的结果会从 NG 变成 OK。</p>
 </div>
-<p>用户确认后，LinX 会再读一遍项目里的设置，告诉用户存进去的和批准的一致。</p></div>
-    </section>
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="chapter__no num">4</span><span class="ph">听不准就问，</span><span class="ph">做不到就直说</span></h2></div>
-      <div class="chapter__body">
-<p>用户说“找出大于等于 30 mm 的划伤”，30 mm 可能指长度、宽度或面积。LinX 不会自己选一个，而是说明这条规则还没有生效，请用户补充。</p>
-<p>测量工具需要在图上手动放置，对话做不了。LinX 会说明原因，并给出入口：<code>Program → Tool Selection → Inspection Tools → Add</code>。</p></div>
-    </section>
-    <section class="chapter">
-      <div class="chapter__head"><h2><span class="ph">现在到哪一步</span></h2></div>
-      <div class="chapter__body">
-<p>在 2026 年 12 月的内部演示里，计数和读码两个任务都能从一句话生成草稿项目，读码任务走完了全部 6 步。</p>
-<p>下一步是让对话更自然、回答更短，同时守住“确认后才生效”这条底线。</p></div>
-    </section>
-    <a class="next" href="../detex/index.html"><span>相关项目</span><strong>DeteX：<span class="ph">让不懂算法的人，</span><span class="ph">也能配好一台 AI 相机</span></strong></a>
+<div class="g2 split"><figure><div class="ui"><div class="plan go"><p class="row"><strong>Change the thresholds</strong><span class="pill done">Approved</span></p><p class="dim" style="margin-top:.6em">What will change</p><ol style="margin-bottom:0"><li>Area &gt; 10 px² then NG → Area &gt; 20 px² then NG</li><li>19 px² → OK; 20 px² → OK; 21 px² → NG</li></ol></div></div><figcaption class="note">按演示界面重绘</figcaption></figure><div><p class="md">LinX 直接写出边界上的结果：20 px² 判 OK，<span class="ph">21 px² 判 NG。</span></p><p class="body" style="margin-top:1rem">用户确认后，LinX 会再读一遍项目里的设置，告诉用户存进去的和批准的一致。</p></div></div>
+    </div></section>
+
+    <section class="board "><div class="w">
+<div class="head"><h3 class="lg"><span class="ph">听不准就问，</span><span class="ph">做不到就直说</span></h3><p class="body">LinX 不会自己替用户选一个意思，也不会假装能做。</p></div>
+<div class="g2"><figure><div class="ui chat"><p class="me">找出大于等于 30 mm 的划伤</p><p class="bot">30 mm 指的是<strong>长度、宽度还是面积</strong>？<br>在你补充之前，这条规则不会生效。</p></div></figure><figure><div class="ui chat"><p class="me">量二维码的角到零件边缘的距离</p><p class="bot">测量工具要在图上手动放置，对话里做不了。请到这里添加：<br><strong>Program → Tool Selection → Inspection Tools → Add</strong></p></div></figure></div>
+<p class="note">对话内容为示意，按 LinX 的回答规则改写。</p>
+    </div></section>
+
+    <section class="board violet"><div class="w">
+<div class="g2"><p class="big num">6 / 6<small>读码任务已走完</small></p><div><h2 class="lg"><span class="ph">现在到哪一步</span></h2><p class="body" style="margin-top:1.5rem">在 2026 年 12 月的内部演示里，计数和读码两个任务都能从一句话生成草稿项目，读码任务走完了全部 6 步。</p><p class="body" style="margin-top:1rem">下一步是让对话更自然、回答更短，同时守住“确认后才生效”这条底线。</p></div></div>
+    </div></section>
+
+    <section class="board deep"><div class="w"><a class="next" href="../detex/index.html"><p class="sub md">相关项目：DeteX</p><h2 class="xl"><span class="ph">让不懂算法的人，</span><span class="ph">也能配好</span><span class="ph">一台 AI 相机 →</span></h2></a></div></section>
   </main>
 
   <footer class="site-footer">
