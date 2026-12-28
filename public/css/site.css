@@ -827,56 +827,41 @@ body.no-webgpu {
 }
 
 /* --------------------------------------------------------------------------
-   作品少于 4 个时的大卡片版式 + 封面图（本项目自己加的，不是 MagicBento
-   原样式）。卡片现在可能是 <a>，要盖掉全局 a 的下划线。
+   有封面的作品卡（本项目自己加的，不是 MagicBento 原样式）。
+   封面铺满整格，下半截压暗，文字叠在上面。卡片是 <a>，要盖掉全局
+   a 的下划线。
    -------------------------------------------------------------------------- */
-.card-grid--featured {
-  max-width: none;
-  gap: clamp(1.25rem, 2.5vw, 2.25rem);
-  padding: 0;
-  font-size: 1rem;
-  grid-template-columns: minmax(0, 1fr);
-}
-.card-grid--featured .magic-bento-card:nth-child(n) { grid-column: auto; grid-row: auto; }
 a.magic-bento-card,
 a.magic-bento-card:hover { border-bottom: 1px solid var(--border-color); }
-
-/* 整行大卡：封面占三分之二，文字在旁边；第二张左右对调 */
-.card-grid--featured .magic-bento-card--cover {
-  aspect-ratio: auto;
-  padding: 0;
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-  grid-template-rows: auto 1fr;
-}
-.card-grid--featured .magic-bento-card__cover {
-  grid-row: 1 / -1;
-  display: block;
+.magic-bento-card__cover {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  aspect-ratio: 16 / 10;
+  max-width: none;
   object-fit: cover;
+  object-position: 50% 0;
 }
-.card-grid--featured .magic-bento-card__header { padding: clamp(1.4rem, 2.4vw, 2.25rem) clamp(1.4rem, 2.4vw, 2.25rem) 0; }
-.card-grid--featured .magic-bento-card__content { padding: clamp(1.4rem, 2.4vw, 2.25rem); align-self: end; }
-@media (min-width: 861px) {
-  .card-grid--featured .magic-bento-card:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
-  .card-grid--featured .magic-bento-card:nth-child(even) .magic-bento-card__cover { grid-column: 2; }
-  .card-grid--featured .magic-bento-card:nth-child(even) .magic-bento-card__header { grid-area: 1 / 1; }
-  .card-grid--featured .magic-bento-card:nth-child(even) .magic-bento-card__content { grid-area: 2 / 1; }
+.magic-bento-card--cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to bottom, transparent 42%, rgba(18, 15, 23, 0.94) 72%, #120F17 82%);
 }
-.card-grid--featured .magic-bento-card__label { font-size: var(--step--1); color: var(--color-muted); }
-.card-grid--featured .magic-bento-card__title {
-  --clamp-title: 4;
-  font-size: clamp(1.75rem, 3.2vw, 2.9rem);
-  line-height: 1.12;
-  letter-spacing: -0.02em;
-  font-weight: var(--weight-title);
-  margin-bottom: 1rem;
+.magic-bento-card--cover .magic-bento-card__header,
+.magic-bento-card--cover .magic-bento-card__content { z-index: 2; }
+.magic-bento-card--cover .magic-bento-card__title { font-size: 1.25rem; font-weight: var(--weight-title); }
+.magic-bento-card--cover .magic-bento-card__description { font-size: 0.875rem; line-height: 1.4; opacity: 1; }
+
+/* 没有大小格之分的窄屏：真实作品排在占位前面，并占满一行 */
+@media (max-width: 1023px) {
+  .magic-bento-card--cover { order: -1; grid-column: 1 / -1; }
 }
-.card-grid--featured .magic-bento-card__description { --clamp-desc: 8; font-size: 1.1rem; line-height: 1.55; }
-@media (max-width: 860px) {
-  .card-grid--featured { width: 100%; }
-  .card-grid--featured .magic-bento-card--cover:nth-child(n) { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
-  .card-grid--featured .magic-bento-card__cover { grid-row: auto; }
+@media (max-width: 599px) {
+  .magic-bento-card--cover { aspect-ratio: 1 / 1.05; }
+  .magic-bento-card--cover::before { background: linear-gradient(to bottom, transparent 30%, rgba(18, 15, 23, 0.94) 56%, #120F17 66%); }
+  .magic-bento-card--cover .magic-bento-card__label { font-size: 0.8125rem; }
+  .magic-bento-card--cover .magic-bento-card__title { --clamp-title: 2; line-height: 1.2; }
+  .magic-bento-card--cover .magic-bento-card__description { --clamp-desc: 4; }
 }

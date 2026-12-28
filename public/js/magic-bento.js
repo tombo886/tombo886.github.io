@@ -64,23 +64,44 @@ const DEFAULTS = {
    作品卡片。数据来自 GET /api/projects（data/projects.json），由
    createMagicBento(container, { cards }) 传进来；没传或接口失败时退回
    下面这份内置数据，内容和 data/projects.json 保持一致。
-   href / image 可选：有 href 时整张卡是链接，有 image 时顶部显示封面。
+   href / image 可选：有 href 时整张卡是链接，有 image 时封面铺满整格。
+   拼版里第 3、4 张是两个大格，放已经写好的作品；其余是占位。
    ---------------------------------------------------------------------- */
 const FALLBACK_CARDS = [
+  {
+    label: "Lead product designer",
+    title: "TODO — Aperture: Defect Review Console",
+    description: "TODO — A review console that lets quality engineers confirm or reject machine-vision defect calls in under three seconds."
+  },
+  {
+    label: "Lead product designer",
+    title: "TODO — Halide: Camera Calibration Flow",
+    description: "TODO — A guided calibration flow that cut average setup time for a six-camera inspection cell from 40 minutes to 11."
+  },
   {
     label: "Product experience designer · 2026",
     title: "DeteX: Smart Camera Software",
     description: "Designed from zero to one: an AI camera that people new to machine vision can set up themselves.",
     href: "work/detex/index.html",
-    image: "work/detex/img/cover.webp",
+    image: "work/detex/img/card.webp"
   },
   {
     label: "Interaction designer · 2026",
     title: "LinX: An Agent Inside DeteX",
     description: "Describe the inspection in one sentence. See exactly what will change. Nothing is saved until you approve.",
     href: "work/linx/index.html",
-    image: "work/linx/img/cover.webp",
+    image: "work/linx/img/card.webp"
   },
+  {
+    label: "Product designer",
+    title: "TODO — Bench: Annotation Tooling",
+    description: "TODO — An annotation tool designed around the reality that the people labelling defects are the people who make the parts."
+  },
+  {
+    label: "Sole designer",
+    title: "TODO — Origin: First Operator Interface",
+    description: "TODO — The first shipped operator interface for a vision inspection station, built with 2 engineers in 11 weeks."
+  }
 ];
 
 function createParticleElement(x, y, color = DEFAULT_GLOW_COLOR) {
@@ -443,8 +464,6 @@ export function createMagicBento(container, options = {}) {
   container.appendChild(grid);
 
   const cardData = Array.isArray(opts.cards) && opts.cards.length ? opts.cards : FALLBACK_CARDS;
-  /* 作品不多时用大卡片并排，不用原组件的六格拼版。 */
-  if (cardData.length < 4) grid.classList.add('card-grid--featured');
   const cards = cardData.map(data => {
     const card = buildCard(data, opts);
     grid.appendChild(card);
