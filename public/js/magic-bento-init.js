@@ -4,7 +4,7 @@
    https://reactbits.dev/components/magic-bento
    ========================================================================== */
 
-import { createMagicBento } from './magic-bento.js?v=20261228b';
+import { createMagicBento } from './magic-bento.js?v=20261228c';
 
 const MAGIC_BENTO_CONFIG = {
   textAutoHide: true,
