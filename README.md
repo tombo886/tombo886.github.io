@@ -37,6 +37,7 @@ npm start              # 或 ./serve.sh / ./serve.sh 3000
 
 推送到 `main` 后，`.github/workflows/pages.yml` 会自动把 `public/` 发布到 Pages。Pages 只能托管静态文件，`server.js` 不在那里运行，所以：
 
+- 改了 `css/site.css`、`css/case.css` 或 `js/magic-bento*.js`，把引用处的 `?v=` 换成新值（`index.html`、`work/*/index.html`、`js/magic-bento-init.js`）。Pages 会让浏览器缓存约 10 分钟，不换会出现新旧文件混用、卡片错位
 - `data/projects.json` 在发布时被复制成 `/api/projects`，作品卡片跟本地后端版一样从这个地址取数据——改作品只改 `data/projects.json`，推送即生效
 - `/api/contact` 不存在，电话按钮不显示，邮箱照常可点
 
