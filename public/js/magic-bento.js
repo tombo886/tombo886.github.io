@@ -82,14 +82,14 @@ const FALLBACK_CARDS = [
     label: "Product experience designer · 2026",
     title: "DeteX: Smart Camera Software",
     description: "Designed from zero to one: an AI camera that people new to machine vision can set up themselves.",
-    href: "work/detex/index.html",
+    href: "work/detex/",
     image: "work/detex/img/card.webp?v=2"
   },
   {
     label: "Interaction designer · 2026",
     title: "LinX: An Agent Inside DeteX",
     description: "Describe the inspection in one sentence. See exactly what will change. Nothing is saved until you approve.",
-    href: "work/linx/index.html",
+    href: "work/linx/",
     image: "work/linx/img/card.webp?v=2"
   },
   {

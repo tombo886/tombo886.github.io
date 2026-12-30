@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DeteX：让不懂算法的人，也能配好一台 AI 相机 — Tombo</title>
+  <script>if(/\/index\.html$/.test(location.pathname))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)</script>
   <meta name="description" content="DeteX 是 UnitX 的 AI 智能相机。这个案例讲我如何从 0 到 1 设计它，把检测算法的复杂性变成用户看得懂、信得过的操作。" />
   <link rel="canonical" href="https://tombo886.github.io/work/detex/" />
   <meta property="og:type" content="article" />
@@ -28,19 +29,19 @@
   <header class="site-header">
     <nav class="nav-bar" aria-label="主导航">
       <div class="nav-bar__brand">
-        <a href="../../index.html" style="border:0"><img class="nav-bar__logo" src="../../img/logo.svg" width="61" height="49" alt="Tombo 首页" /></a>
+        <a href="../../" style="border:0"><img class="nav-bar__logo" src="../../img/logo.svg" width="61" height="49" alt="Tombo 首页" /></a>
       </div>
       <ul class="nav-bar__links">
-        <li><a href="../../index.html#work">Work</a></li>
-        <li><a href="../../index.html#about">About</a></li>
+        <li><a href="../../#work">Work</a></li>
+        <li><a href="../../#about">About</a></li>
       </ul>
-      <a class="btn btn--primary btn--sm" href="../../index.html#contact">Contact</a>
+      <a class="btn btn--primary btn--sm" href="../../#contact">Contact</a>
     </nav>
   </header>
 
   <main id="main-content">
 <header class="board hero"><div class="w">
-      <a class="hero__back" href="../../index.html#work">← Work</a>
+      <a class="hero__back" href="../../#work">← Work</a>
       <h1 class="xl"><span class="ph">让不懂算法的人，</span><span class="ph">也能配好</span><span class="ph">一台 AI 相机</span></h1>
       <p class="hero__lead md">DeteX 是一台 AI 智能相机，拍图、检测、判定、给产线发结果，都在一台相机里完成。我从 0 到 1 负责它的软件设计。</p>
       <div class="hero__stage"><div class="shot"><img src="img/tools.webp" width="1920" height="1080" alt="DeteX 工具选择页：左侧相机画面，右侧检测工具列表" /></div></div>
@@ -109,7 +110,7 @@
 
     <section class="board "><div class="w">
 <div class="g2 split"><div><h3 class="lg"><span class="ph">哪些是用户画的，</span><span class="ph">哪些是算法找到的，</span><span class="ph">分清楚</span></h3><p class="body" style="margin-top:1.5rem">结果不准时，用户就知道该去调范围，而不是去拖那个圆。</p></div><figure class="dia"><svg viewBox="0 0 640 360" aria-hidden="true"><rect width="640" height="360" fill="#1b1428"/><circle cx="250" cy="180" r="112" fill="#4a3d6e"/><circle cx="250" cy="180" r="140" fill="none" stroke="#c8b4ff" stroke-width="3" stroke-dasharray="9 7"/><circle cx="250" cy="180" r="84" fill="#1b1428" stroke="#c8b4ff" stroke-width="3" stroke-dasharray="9 7"/><rect x="243" y="33" width="14" height="14" fill="#fff" stroke="#6b4fd8" stroke-width="3"/><rect x="383" y="173" width="14" height="14" fill="#fff" stroke="#6b4fd8" stroke-width="3"/><rect x="243" y="313" width="14" height="14" fill="#fff" stroke="#6b4fd8" stroke-width="3"/><rect x="103" y="173" width="14" height="14" fill="#fff" stroke="#6b4fd8" stroke-width="3"/><circle cx="250" cy="180" r="112" fill="none" stroke="#3ddc97" stroke-width="5"/><path d="M349 81L420 62M362 180" stroke="#c8b4ff" stroke-width="2"/><path d="M361 200L420 250" stroke="#3ddc97" stroke-width="2"/><g font-family="Inter,sans-serif" font-size="28" font-weight="500"><text x="430" y="60" fill="#c8b4ff">搜索范围</text><text x="430" y="92" fill="#aaa5b3" font-size="21">用户画的，可以拖</text><text x="430" y="254" fill="#3ddc97">找到的圆</text><text x="430" y="286" fill="#aaa5b3" font-size="21">算法给的，不能拖</text></g></svg><figcaption class="note">测量一个圆时的示意</figcaption></figure></div>
-<p class="md">再往前一步，用户可以直接说一句话开始配置，见 <a href="../linx/index.html">LinX</a>。</p>
+<p class="md">再往前一步，用户可以直接说一句话开始配置，见 <a href="../linx/">LinX</a>。</p>
     </div></section>
 
     <section class="board light" id="need-3"><div class="w">
@@ -169,7 +170,7 @@
 <ul class="strike"><li><s>多放一点，总有人用得上</s><span>每页先写清用户要确认的三四件事，对应不上的不放</span></li><li><s>面板里再重复一遍参数</s><span>画布上能直接拖的，只留画布上那一处</span></li><li><s>先做出来，看看再说</s><span>不确定的功能直接砍掉</span></li></ul>
     </div></section>
 
-    <section class="board deep"><div class="w"><a class="next" href="../linx/index.html"><p class="sub md">下一个项目：LinX</p><h2 class="xl"><span class="ph">AI 替你配置，</span><span class="ph">由你来确认 →</span></h2></a></div></section>
+    <section class="board deep"><div class="w"><a class="next" href="../linx/"><p class="sub md">下一个项目：LinX</p><h2 class="xl"><span class="ph">AI 替你配置，</span><span class="ph">由你来确认 →</span></h2></a></div></section>
   </main>
 
   <footer class="site-footer">

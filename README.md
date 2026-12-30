@@ -199,10 +199,8 @@ curl -s http://localhost:8080/ | python3 -c "import sys,re,json; print(json.dump
 
 | 搜什么 | 换成 |
 |---|---|
-| `example.com` | 你的真实域名（`canonical`、`og:url`、JSON-LD 的所有 `@id`） |
+| `tombo886.github.io` | 换独立域名时改成新域名（`canonical`、`og:url`、JSON-LD 的所有 `@id`） |
 | `Feiping Liu` / `刘飞平` | 你的名字 |
-| `hello@example.com` | 你的邮箱 |
-| `your-handle` | GitHub / LinkedIn / Dribbble 用户名 |
 | `Product Designer — industrial…` | 你真实的角色描述（四处要一起改） |
 
 然后是十个项目本身：`index.html` 里每个 `<article class="project">` 和 `<head>` 里对应的 `CreativeWork` 节点要同步改。**两处都要改**——只改 HTML 不改 JSON-LD 的话，机器读到的是旧的。

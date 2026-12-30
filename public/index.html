@@ -10,18 +10,20 @@
        你做什么"的说法必须一致，且必须是能被当作事实读取的名字——h1
        是句问候语（"Hi, I’m Tombo"），不能拿去同步这三处，那会让机器把
        问候语误当成本人姓名。h1 允许跟这三处措辞不同，是刻意的。
-       TODO: 全文搜索 "example.com" 和 "Tombo" 换成你自己的。
+       以后换独立域名：全文搜索 "tombo886.github.io" 替换。
        ==================================================================== -->
   <title>Tombo — Product Experience Designer</title>
   <meta name="description"
     content="Portfolio of Tombo, a product experience designer working on industrial automation interfaces." />
-  <link rel="canonical" href="https://example.com/" />
+  <!-- 地址栏里的 index.html 去掉，保持网址简短 -->
+  <script>if(/\/index\.html$/.test(location.pathname))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)</script>
+  <link rel="canonical" href="https://tombo886.github.io/" />
 
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Tombo — Product Experience Designer" />
   <meta property="og:description"
     content="Portfolio of Tombo, a product experience designer working on industrial automation interfaces." />
-  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:url" content="https://tombo886.github.io/" />
   <meta name="twitter:card" content="summary" />
 
   <!-- 字体预载：可变字体一个文件覆盖全部字重，优先级最高 -->
@@ -61,12 +63,12 @@
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://example.com/#person",
+        "@id": "https://tombo886.github.io/#person",
         "name": "Tombo",
         "alternateName": ["Feiping Liu", "刘飞平"],
         "jobTitle": "Product Experience Designer",
         "description": "Product experience designer working on industrial automation interfaces.",
-        "url": "https://example.com/",
+        "url": "https://tombo886.github.io/",
         "email": "mailto:tomboliu@qq.com",
         "knowsLanguage": ["en", "zh-Hans"],
         "knowsAbout": [
@@ -76,32 +78,27 @@
           "Data visualisation",
           "Human-machine interface design"
         ],
-        "sameAs": [
-          "https://github.com/your-handle",
-          "https://www.linkedin.com/in/your-handle",
-          "https://dribbble.com/your-handle"
-        ],
+        "sameAs": ["https://github.com/tombo886"],
         "worksFor": {
           "@type": "Organization",
-          "name": "UnitX",
-          "url": "https://example.com/"
+          "name": "UnitX"
         }
       },
       {
         "@type": "WebSite",
-        "@id": "https://example.com/#website",
-        "url": "https://example.com/",
+        "@id": "https://tombo886.github.io/#website",
+        "url": "https://tombo886.github.io/",
         "name": "Tombo — Portfolio",
         "inLanguage": "en",
-        "publisher": { "@id": "https://example.com/#person" }
+        "publisher": { "@id": "https://tombo886.github.io/#person" }
       },
       {
         "@type": "ProfilePage",
-        "@id": "https://example.com/#page",
-        "url": "https://example.com/",
+        "@id": "https://tombo886.github.io/#page",
+        "url": "https://tombo886.github.io/",
         "name": "Tombo — Product Experience Designer",
-        "isPartOf": { "@id": "https://example.com/#website" },
-        "mainEntity": { "@id": "https://example.com/#person" },
+        "isPartOf": { "@id": "https://tombo886.github.io/#website" },
+        "mainEntity": { "@id": "https://tombo886.github.io/#person" },
         "dateModified": "2026-09-24"
       }
     ]
@@ -289,7 +286,7 @@
        import，原因见该文件顶部注释。必须排在 magic-bento-init.js
        之前。 -->
   <script src="js/vendor/gsap.min.js"></script>
-  <script type="module" src="js/magic-bento-init.js?v=20261228c"></script>
+  <script type="module" src="js/magic-bento-init.js?v=20261230a"></script>
 </body>
 
 </html>
